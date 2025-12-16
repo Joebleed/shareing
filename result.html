@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>نتائج المشاركه</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="loadResult()">
+
+<div class="overlay"></div>
+
+<div class="box">
+    <h2>حدث خطاء غير مغروف</h2>
+
+    <p><strong>الرابط:</strong></p>
+    <p id="videoUrl"></p>
+
+    <hr style="margin:15px 0">
+
+    <p>👁️ المشاهدات: <span id="views"></span></p>
+    <p>👍 الإعجابات: <span id="likes"></span></p>
+    <p>💬 التعليقات: <span id="comments"></span></p>
+
+    <button style="margin-top:15px" onclick="logout()">اعاده محاوله الاتصال بالخادم</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
