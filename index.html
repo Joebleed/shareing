@@ -2,22 +2,94 @@
 <html lang="ar">
 <head>
     <meta charset="UTF-8">
-    <title>Login</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>الموقع تحت الصيانة</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Tahoma, Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: url("bg.jpg") no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Blur overlay */
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(6px);
+        }
+
+        .maintenance-box {
+            position: relative;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 420px;
+            width: 90%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .maintenance-box h1 {
+            color: #d32f2f;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .maintenance-box p {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .loader {
+            margin: 25px auto 0;
+            width: 45px;
+            height: 45px;
+            border: 5px solid #ddd;
+            border-top: 5px solid #d32f2f;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .note {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
 </head>
 <body>
 
-<div class="overlay"></div>
+    <div class="maintenance-box">
+        <h1>🚧 الموقع تحت الصيانة</h1>
+        <p>
+            نعمل حاليًا على تحسين الموقع وإضافة ميزات جديدة.<br>
+            يُرجى المحاولة مرة أخرى لاحقًا.
+        </p>
 
-<div class="box">
-    <h2>تسجيل الدخول</h2>
+        <div class="loader"></div>
 
-    <input type="text" id="loginId" placeholder="ID">
-    <input type="password" id="loginPass" placeholder="Password">
+        <div class="note">
+            شكرًا لتفهمكم 💙
+        </div>
+    </div>
 
-    <button onclick="login()">دخول</button>
-</div>
-
-<script src="js/script.js"></script>
 </body>
 </html>
